@@ -6,3 +6,4 @@
   * [[Agregar Colaboradores|Colaboradores#agregar-colaboradores]]
   * [[Editar Colaboradores|Colaboradores#agregar-colaboradores]]
   * [[Eliminar Colaboradores|Colaboradores#agregar-colaboradores]]
+* [[Log de sistema]]
