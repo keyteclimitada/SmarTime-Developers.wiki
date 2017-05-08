@@ -1,4 +1,4 @@
-* [[Herramientas útiles]]
-* [[Atributos dinámicos]]
-  * [[Agregar Colaborador|Colaboradores#agregar-colaborador]]
-  * [[GET lista de atributos|Atributos-dinámicos#wiki-obtener-una-colección-de-atributos-dinámicos]]
+* [[Colaboradores]]
+  * [[Agregar Colaboradores|Colaboradores#agregar-colaborador]]
+  * [[Editar Colaboradores|Colaboradores#agregar-colaborador]]
+  * [[Eliminar Colaboradores|Colaboradores#agregar-colaborador]]
