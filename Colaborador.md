@@ -36,6 +36,7 @@ if($response === FALSE){
 $responseData = json_decode($response, TRUE);
 
 // Print the date from the response
-echo $responseData['published'];`
+echo $responseData['published'];
+`
 ## Editar Colaborador
 ## Eliminar Colaborador
