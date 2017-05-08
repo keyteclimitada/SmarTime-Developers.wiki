@@ -7,8 +7,8 @@
   * [[Editar Colaboradores|Colaboradores#agregar-colaboradores]]
   * [[Eliminar Colaboradores|Colaboradores#agregar-colaboradores]]
 * [[Registros de Asistencia]]
-  * [[Colaborador|Colaboradores#agregar-colaboradores]]
-  * [[Sucursal|Colaboradores#agregar-colaboradores]]
-  * [[Instancia|Colaboradores#agregar-colaboradores]]
+  * [[Colaborador|Registros de Asistencia#agregar-colaboradores]]
+  * [[Sucursal|Registros de Asistencia#agregar-colaboradores]]
+  * [[Instancia|Registros de Asistencia#agregar-colaboradores]]
 * [[Log de sistema]]
 
