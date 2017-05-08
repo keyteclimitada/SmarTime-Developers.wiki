@@ -1,3 +1,3 @@
-## Agregar Colaborador
-## Editar Colaborador
-## Eliminar Colaborador
+## Agregar Colaboradores
+## Editar Colaboradores
+## Eliminar Colaboradores
