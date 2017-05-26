@@ -39,7 +39,27 @@ GET `v3/asistencia/colaboradores/` retornará la lista de colaboradores de su or
             "segundo_nombre": "ALFONSO",
             "apellido_paterno": "MARTINEZ",
             "apellido_materno": "CASTRO",
-            "correo_corporativo": "ejemplo@ejemplo.com",
+            "correo_corporativo": "cmartinez@ejemplo.com",
+            "jornada_laboral": "45.0",
+            "sucursal": "Casa Central"
+        },
+        {
+            "id": "12.589.632-8",
+            "primer_nombre": "STEPHANIE",
+            "segundo_nombre": "ANDREA",
+            "apellido_paterno": "SANCHEZ",
+            "apellido_materno": "SOLIS",
+            "correo_corporativo": "ssanchez@ejemplo.com",
+            "jornada_laboral": "45.0",
+            "sucursal": "Casa Central"
+        },
+        {
+            "id": "11.123.456-7",
+            "primer_nombre": "PHILLIP",
+            "segundo_nombre": "ALEJANDRO",
+            "apellido_paterno": "FIGUEROA",
+            "apellido_materno": "VALDEZ",
+            "correo_corporativo": "pfigueroa@ejemplo.com",
             "jornada_laboral": "45.0",
             "sucursal": "Casa Central"
         }
