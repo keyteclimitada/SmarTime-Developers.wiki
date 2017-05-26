@@ -10,4 +10,5 @@
   * [[Sucursal|Registros de Asistencia#agregar-sucursal]]
   * [[Instancia|Registros de Asistencia#agregar-instancia]]
 * [[Log de sistema]]
+  * [[Estructura JSON|Log de sistema#estructura-json]]
 
