@@ -19,7 +19,7 @@ Al ejecutar la petición, la API retornará un JSON como el siguiente:
 - **fecha**: fecha en que se llevó a cabo la acción.
 - **sucursal**: sucursal en la que se llevó a cabo la acción.
 
-## Obtener el Log del día
+## Obtener el Log del sistema
 GET `/v3/asistencia/auditoria/{tipo}`, retornará el log del sistema y dependiendo del valor del atributo este puede retornar el log del día, los últimos 7 días, o los últimos 30 días.
 
 #### Paramatros
