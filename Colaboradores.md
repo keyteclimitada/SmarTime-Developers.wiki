@@ -54,7 +54,7 @@ GET `v3/asistencia/colaboradores/` retornará la lista de colaboradores de su or
             "sucursal": "Casa Central"
         },
         {
-            "id": "11.123.456-7",
+            "id": "17.235.748-8",
             "primer_nombre": "PHILLIP",
             "segundo_nombre": "ALEJANDRO",
             "apellido_paterno": "FIGUEROA",
