@@ -11,4 +11,5 @@
   * [[Instancia|Registros de Asistencia#agregar-instancia]]
 * [[Log de sistema]]
   * [[Estructura JSON|Log de sistema#estructura-json]]
+  * [[GET log del sistema|Log-de-sistema#obtener-el-log-del-sistema]]
 
