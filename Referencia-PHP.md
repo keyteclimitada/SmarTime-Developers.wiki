@@ -23,7 +23,7 @@ Código Curl en PHP
         );
 
         //url de petición
-        $url = "http://api.keycloud.cl/v3/asistencia/auditoria/".$periodo;
+        $url = "http://api.keycloud.cl/v3/asistencia/{apartado}/{periodo}";
 
         $ch = curl_init();
         /*inicio traspaso de información por GET usando CURL*/
