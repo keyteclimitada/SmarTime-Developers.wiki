@@ -1,6 +1,15 @@
 ## Peticiones
 Para realizar las peticiones, es necesario enviar en la cabecera la clave de autorización de la API y la instancia de la empresa.
 
+#### Headers
+
+Para poder realizar las peticiones, es necesario que estas cuenten con cabeceras o headers, las cuales debe tener la clave de autorización y la instancia de la empresa.
+
+Estas cabeceras deben llevar los siguientes nombres:
+
+- Authorization: es la clave de autorización única entregada para poder utilizar la API.
+- Instancia: es el código único asignado a cada empresa dentro de SmarTime.
+
 #### Petición GET
 Código Curl en PHP
 
