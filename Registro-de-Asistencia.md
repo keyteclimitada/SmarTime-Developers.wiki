@@ -72,173 +72,291 @@ GET `/v3/asistencia/marcajes/`, esta solicitud obtendrá todos los marcajes del 
 }
 ```
 
-GET `/v3/asistencia/marcajes/2/`, esta petición obtendrá los marcajes de los últimos 7 días, y le entregará un JSON como el siguiente:
+GET `/v3/asistencia/marcajes/2/`, esta petición obtendrá los marcajes de los últimos 7 días en un JSON como el siguiente:
 
 ```JSON
 {
     "Marcajes": [
         {
             "identificador": "11.123.456-7",
-            "nombre_colaborador": "ALEX JAVIER BARRAZA CIFUENTES",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
             "fecha": "23/05/2017",
             "hora": "17:51:38",
-            "tipo_marcaje": "Entrada",
+            "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "16.966.997-k",
-            "nombre_colaborador": "ALEX JAVIER BARRAZA CIFUENTES",
-            "fecha": "29\/05\/2017",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "22/05/2017",
             "hora": "10:35:44",
-            "tipo_marcaje": "Salida",
+            "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "16.966.997-k",
-            "nombre_colaborador": "ALEX JAVIER BARRAZA CIFUENTES",
-            "fecha": "22\/05\/2017",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "22/05/2017",
             "hora": "17:25:40",
-            "tipo_marcaje": "Entrada",
-            "metodo_marcaje": "Biometrico",
-            "estado_marcaje": "Activa"
-        },
-        {
-            "identificador": "18.079.807-2",
-            "nombre_colaborador": "FLAVIO ALBERTO TOBAR CID",
-            "fecha": "29\/05\/2017",
-            "hora": "10:18:42",
             "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.079.807-2",
-            "nombre_colaborador": "FLAVIO ALBERTO TOBAR CID",
-            "fecha": "22\/05\/2017",
-            "hora": "16:05:38",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "19/05/2017",
+            "hora": "10:18:42",
             "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.079.807-2",
-            "nombre_colaborador": "FLAVIO ALBERTO TOBAR CID",
-            "fecha": "23\/05\/2017",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "19/05/2017",
+            "hora": "16:05:38",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "18/05/2017",
             "hora": "09:29:27",
             "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.165.712-k",
-            "nombre_colaborador": "DARKO ALFONSO SALAZAR VON BISCHOFFSHAUSEN",
-            "fecha": "23\/05\/2017",
-            "hora": "13:45:48",
-            "tipo_marcaje": "Entrada",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "18/05/2017",
+            "hora": "18:45:48",
+            "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.165.712-k",
-            "nombre_colaborador": "DARKO ALFONSO SALAZAR VON BISCHOFFSHAUSEN",
-            "fecha": "29\/05\/2017",
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "17/05/2017",
             "hora": "10:21:47",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "11.123.456-7",
+            "nombre_colaborador": "CARLOS ALFONSO MARTINEZ CASTRO",
+            "fecha": "17/05/2017",
+            "hora": "18:30:57",
             "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.165.712-k",
-            "nombre_colaborador": "DARKO ALFONSO SALAZAR VON BISCHOFFSHAUSEN",
-            "fecha": "29\/05\/2017",
-            "hora": "11:01:57",
-            "tipo_marcaje": "Salida",
-            "metodo_marcaje": "Biometrico",
-            "estado_marcaje": "Activa"
-        },
-        {
-            "identificador": "18.669.214-4",
-            "nombre_colaborador": "CRISTOBAL ANDRES MIRANDA CONCHA",
-            "fecha": "26\/05\/2017",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
             "hora": "09:35:56",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
+            "hora": "18:05:09",
             "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.669.214-4",
-            "nombre_colaborador": "CRISTOBAL ANDRES MIRANDA CONCHA",
-            "fecha": "26\/05\/2017",
-            "hora": "12:05:09",
-            "tipo_marcaje": "Salida",
-            "metodo_marcaje": "Biometrico",
-            "estado_marcaje": "Activa"
-        },
-        {
-            "identificador": "18.669.214-4",
-            "nombre_colaborador": "CRISTOBAL ANDRES MIRANDA CONCHA",
-            "fecha": "26\/05\/2017",
-            "hora": "16:07:14",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "22/05/2017",
+            "hora": "09:07:14",
             "tipo_marcaje": "Entrada",
             "metodo_marcaje": "GPS",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.701.736-k",
-            "nombre_colaborador": "DAVID YOEL MU\u00f1OZ RODRIGUEZ",
-            "fecha": "23\/05\/2017",
-            "hora": "17:26:37",
-            "tipo_marcaje": "Entrada",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "22/05/2017",
+            "hora": "18:26:37",
+            "tipo_marcaje": "Salida",
             "metodo_marcaje": "GPS",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.701.736-k",
-            "nombre_colaborador": "DAVID YOEL MU\u00f1OZ RODRIGUEZ",
-            "fecha": "29\/05\/2017",
-            "hora": "11:13:42",
-            "tipo_marcaje": "Salida",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "19/05/2017",
+            "hora": "09:13:42",
+            "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.701.736-k",
-            "nombre_colaborador": "DAVID YOEL MU\u00f1OZ RODRIGUEZ",
-            "fecha": "22\/05\/2017",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "19/05/2017",
             "hora": "17:09:36",
-            "tipo_marcaje": "Entrada",
+            "tipo_marcaje": "Salida",
             "metodo_marcaje": "GPS",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.829.483-9",
-            "nombre_colaborador": "JUAN JOSE ACEITUNO RAMIREZ",
-            "fecha": "29\/05\/2017",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "18/05/2017",
             "hora": "09:41:50",
-            "tipo_marcaje": "Salida",
+            "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.829.483-9",
-            "nombre_colaborador": "JUAN JOSE ACEITUNO RAMIREZ",
-            "fecha": "29\/05\/2017",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "17/05/2017",
             "hora": "11:07:50",
-            "tipo_marcaje": "Salida",
+            "tipo_marcaje": "Entrada",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         },
         {
-            "identificador": "18.829.483-9",
-            "nombre_colaborador": "JUAN JOSE ACEITUNO RAMIREZ",
-            "fecha": "29\/05\/2017",
-            "hora": "11:08:42",
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "17/05/2017",
+            "hora": "18:08:42",
             "tipo_marcaje": "Salida",
             "metodo_marcaje": "Biometrico",
             "estado_marcaje": "Activa"
         }
     ]
 }
+```
+
+GET /v3/asistencia/marcajes/125896328`, o GET /v3/asistencia/marcajes/1/125896328`, obtendrá los marcajes del día del colaborador por medio de un JSON como el siguiente:
+
+```JSON
+{
+    "Marcajes": [
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
+            "hora": "09:35:56",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
+            "hora": "18:05:09",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        }
+    ]
+}
+```
+
+GET /v3/asistencia/marcajes/2/125896328`, obtendrá los marcajes de los últimos 7 días de un colaborador en específico en un JSON como el siguiente:
+
+```JSON
+{
+    "Marcajes": [
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
+            "hora": "09:35:56",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "23/05/2017",
+            "hora": "18:05:09",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "22/05/2017",
+            "hora": "09:07:14",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "GPS",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "22/05/2017",
+            "hora": "18:26:37",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "GPS",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "19/05/2017",
+            "hora": "09:13:42",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "19/05/2017",
+            "hora": "17:09:36",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "GPS",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "18/05/2017",
+            "hora": "09:41:50",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "17/05/2017",
+            "hora": "11:07:50",
+            "tipo_marcaje": "Entrada",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        },
+        {
+            "identificador": "12.589.632-8",
+            "nombre_colaborador": "STEPHANIE ANDREA SANCHEZ SOLIS",
+            "fecha": "17/05/2017",
+            "hora": "18:08:42",
+            "tipo_marcaje": "Salida",
+            "metodo_marcaje": "Biometrico",
+            "estado_marcaje": "Activa"
+        }
+    ]
+}
+
 ```
