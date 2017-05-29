@@ -1,4 +1,4 @@
-* [[Referencias PHP]]
+* [[Referencia PHP]]
 * [[Colaborador]]
   * [[Agregar Colaborador|Colaborador#agregar-colaborador]]
   * [[Editar Colaborador|Colaborador#agregar-colaborador]]
