@@ -10,9 +10,9 @@ Código Curl en PHP
         
         $cabeceras = array(
             //clave de autorización API
-            "Authorization" => claveApi,
+            "Authorization : claveApi",
             //instancia de la empresa
-            "Instancia" => instancia
+            "Instancia : instancia"
         );
 
         //url de petición
