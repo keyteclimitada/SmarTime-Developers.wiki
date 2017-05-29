@@ -2,7 +2,7 @@
 * [[Colaboradores]]
   * [[Ejemplo JSON|Colaboradores#estructura-json]]
   * [[Obtener Colaboradores|Colaboradores#obtener-todos-los-colaboradores]]
-* [[Registros de Asistencia]]
+* [[Registro de Asistencia]]
   * [[Ejemplo JSON|Registro de Asistencia#estructura-json]]
   * [[Obtener Marcajes|Registro de Asistencia#obtener-marcajes]]
 * [[Log de sistema]]
