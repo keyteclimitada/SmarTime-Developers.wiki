@@ -1,8 +1,4 @@
 * [[Referencia PHP]]
-* [[Colaborador]]
-  * [[Agregar Colaborador|Colaborador#agregar-colaborador]]
-  * [[Editar Colaborador|Colaborador#agregar-colaborador]]
-  * [[Eliminar Colaborador|Colaborador#agregar-colaborador]]
 * [[Colaboradores]]
   * [[Ejemplo JSON|Colaboradores#estructura-json]]
   * [[Obtener Colaboradores|Colaboradores#obtener-todos-los-colaboradores]]
