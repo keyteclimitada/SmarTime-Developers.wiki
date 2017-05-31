@@ -20,8 +20,8 @@ Al ejecutar la petición, la API retornará un JSON como el siguiente:
 - **nombre_colaborador**: nombre completo del colaborador que realizó el marcaje.
 - **fecha**: fecha en la que se realizó el marcaje.
 - **hora**: hora en la que se realizó el marcaje.
-- **tipo_marcaje**: tipo de marcaje que se realizó (Entrada, Salida, Checkpoint o no indica).
-- **metodo_marcaje**: metodo del marcaje (Biometrico, Manual o GPS).
+- **tipo_marcaje**: tipo de marcaje que se realizó (`Entrada`, `Salida`, `Checkpoint `o `no indica`).
+- **metodo_marcaje**: metodo del marcaje (`Biometrico`, `Manual `o `GPS`).
 - **estado_marcaje**: indica si el marcaje está activo o si fue eliminado.
 
 ## Obtener marcajes
