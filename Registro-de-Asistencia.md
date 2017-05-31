@@ -32,6 +32,7 @@ GET `/v3/asistencia/marcajes/{periodo}/{id_colaborador}`, retornará los marcaje
    
    - **1**: Obtiene los marcajes del día (valor por defecto si no se define el periodo).
    - **2**: Obtiene los marcajes de los últimos 7 días.
+   - **3**; Obtiene los marcajes de los últimos 30 días (solo para un colaborador en específico).
 
 - **{id_colaborador}**: Permite obtener los marcajes de un único colaborador.
 
