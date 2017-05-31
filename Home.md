@@ -15,4 +15,4 @@ Un cliente de API se encarga de muchos de los detalles de bajo nivel de hacer so
 Actualmente nos encontramos fortaleciendo los entornos de PHP, C# y Android, si deseas aportar con sugerencias o mejoras, estaremos atentos!
 
 ## Detalles Importantes
-* `Versión 3.0` Se optimiza obtención de registros de asistencia hasta 1 mes (por organización)
+* `Versión 3.0` Se optimiza obtención de registros de asistencia hasta 1 mes (por colaborador)
