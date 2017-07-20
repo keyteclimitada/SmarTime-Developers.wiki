@@ -1,4 +1,4 @@
-![smartime](http://www.smartime.cl/SYS_assets/img/logo.png)
+![smartime](http://smartime.cl/recursos/restfulapi.jpg)
 
 ## Versión de API soportada
 `SmarTime API 2.5`
